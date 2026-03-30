@@ -17,6 +17,10 @@ An MCP server that delivers crypto ETF flow data to power AI agents' decision-ma
 - **Markdown Table Output**: Leverages pivot tables to present data with ETF tickers as columns, dates as rows, and a total column for summed flows.
 - **Prompt Guidance**: Includes a prompt (`etf_flow_prompt`) to streamline LLM interactions for user-friendly queries.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-etf-flow-mcp).
+
 ## Prerequisites
 
 - **Python**: Version 3.10 or higher.
